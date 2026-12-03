@@ -2,7 +2,7 @@
   {
     "appName": "CapCut",
     "packageName": "com.lemon.lvoverseas",
-    "versionCode": 17100600,
+    "versionCode": 19600200,
     "updateUrl": "https://t.me/officialSNMods",
     "title": "تم تنزيل اصدار جديد v33.3.3!",
     "description": "يتوفر تحديث جديد.\n1.تم اصلاح المشاكل\n2.القوالب وكل شيء شغال\n4.يرجى التحديث الى احدث اصدار",
